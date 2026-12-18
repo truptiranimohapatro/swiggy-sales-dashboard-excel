@@ -18,11 +18,9 @@ This project analyzes Swiggy food delivery sales data in a single, filter-driven
 
 ---
 
-## 🖼️ Dashboard Preview
+## 📊 Dashboard Preview
 
-<p align="center">
-  <img src="Swiggy%20Dashboard.jpg" alt="Swiggy Sales Dashboard" width="100%">
-</p>
+![Swiggy Sales Dashboard](Dashboard.jpg)
 
 ---
 
