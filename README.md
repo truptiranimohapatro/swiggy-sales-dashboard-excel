@@ -98,7 +98,6 @@ This project analyzes Swiggy food delivery sales data in a single, filter-driven
 ## 📂 Dataset
 
 [⬇️ View Swiggy Raw Data](https://drive.google.com/drive/folders/1LRBPgaVNf6tOttHjNvlGjsOsGh0qJOks?usp=sharing)
-[⬇️ View Swiggy Dashbaord](https://docs.google.com/spreadsheets/d/1UeEVXukc_YLQ8K-4epBUUNpA77QCFA0x/edit?usp=sharing&ouid=110234731011492092452&rtpof=true&sd=true)
 
 ---
 
